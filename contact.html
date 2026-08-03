@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Harrison's PC Tech Solutions for PC optimisation, upgrade advice, compatibility checks and custom PC specifications." />
+  <meta name="theme-color" content="#f6f7f9" />
+  <title>Contact | Harrison's PC Tech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Harrison's PC Tech Solutions home">
+        <span class="brand-mark">H</span>
+        <span class="brand-name">Harrison's PC Tech Solutions</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a class="active" href="contact.html">Contact</a>
+        <a class="nav-button" href="https://www.fiverr.com/optimizer123" target="_blank" rel="noopener noreferrer">Fiverr</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <p class="kicker">Contact</p>
+          <h1>Tell me what you need help with.</h1>
+          <p>
+            Add as much information as you can about your PC, your budget and what you are trying to improve. The form will open Gmail with everything filled in for you.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span>Email</span>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harrisondevall%40gmail.com" target="_blank" rel="noopener noreferrer">harrisondevall@gmail.com</a>
+            </div>
+            <div class="contact-detail">
+              <span>Fiverr</span>
+              <a href="https://www.fiverr.com/optimizer123" target="_blank" rel="noopener noreferrer">fiverr.com/optimizer123</a>
+            </div>
+          </div>
+
+          <div class="what-to-send">
+            <h2>Useful details to include</h2>
+            <ul>
+              <li>Your CPU, GPU and RAM</li>
+              <li>Your motherboard and power supply, when known</li>
+              <li>Your budget</li>
+              <li>The games or software you use</li>
+              <li>Any performance problem or error you have noticed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="contact-card reveal" data-delay="100">
+          <div class="form-heading">
+            <h2>Prepare an email</h2>
+            <p>Nothing is sent automatically. You will review the message in Gmail and press Send yourself.</p>
+          </div>
+
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="field-group">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" placeholder="Your name" />
+              </div>
+              <div class="field-group">
+                <label for="email">Your email address</label>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="service">What do you need help with?</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Choose a service</option>
+                <option>PC optimisation</option>
+                <option>Custom PC specification</option>
+                <option>Upgrade recommendations</option>
+                <option>Compatibility check</option>
+                <option>Other PC advice</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="message">Your PC and what you want to improve</label>
+              <textarea id="message" name="message" rows="8" required placeholder="For example: Ryzen 5 5600G, RX 5600 XT, 32GB RAM. I want better performance at 1440p and have a budget of £400..."></textarea>
+            </div>
+
+            <button class="button primary full-width" type="submit">Open this message in Gmail</button>
+            <p class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <strong>Harrison's PC Tech Solutions</strong>
+        <p>PC optimisation, upgrade planning and hardware advice.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="https://www.fiverr.com/optimizer123" target="_blank" rel="noopener noreferrer">Fiverr</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Harrison Devall</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
